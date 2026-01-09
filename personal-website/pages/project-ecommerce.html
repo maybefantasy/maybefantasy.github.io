@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电商网站项目 - 何家智</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <style>
+        .project-detail {
+            max-width: 1200px;
+            margin: 100px auto 0;
+            padding: 2rem;
+        }
+        
+        .project-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .project-title {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .project-meta {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .meta-item {
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .project-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+        
+        .project-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .project-features, .tech-stack {
+            margin: 2rem 0;
+        }
+        
+        .feature-list, .tech-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        .feature-list li, .tech-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .feature-list li:before, .tech-list li:before {
+            content: "✓";
+            color: var(--secondary-color);
+            margin-right: 0.5rem;
+        }
+        
+        .btn {
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: var(--transition);
+            display: inline-block;
+            margin-right: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .btn-primary {
+            background: var(--secondary-color);
+            color: white;
+        }
+        
+        .btn-secondary {
+            background: var(--accent-color);
+            color: white;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        @media (max-width: 768px) {
+            .project-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="../index.html" style="text-decoration: none; color: inherit;">何家智</a></div>
+        </div>
+    </nav>
+
+    <main class="project-detail">
+        <div class="project-header">
+            <h1 class="project-title">电商网站前端项目</h1>
+            <div class="project-meta">
+                <div class="meta-item"><strong>项目类型：</strong>前端开发</div>
+                <div class="meta-item"><strong>开发时间：</strong>2024年9月-2024年12月</div>
+                <div class="meta-item"><strong>项目状态：</strong>已完成</div>
+            </div>
+        </div>
+
+        <div class="project-content">
+            <div class="project-info">
+                <h2>项目概述</h2>
+                <p>这是一个基于Vue.js开发的现代化电商网站前端项目,实现了完整的电商购物流程。项目采用组件化开发思想，具有良好的代码结构和可维护性。</p>
+
+                <div class="project-features">
+                    <h3>主要功能</h3>
+                    <ul class="feature-list">
+                        <li>用户注册登录系统</li>
+                        <li>商品分类浏览和搜索</li>
+                        <li>商品详情展示</li>
+                        <li>购物车管理</li>
+                        <li>订单生成和支付流程</li>
+                        <li>用户个人中心</li>
+                        <li>响应式设计，支持移动端</li>
+                    </ul>
+                </div>
+
+                <div class="tech-stack">
+                    <h3>技术栈</h3>
+                    <ul class="tech-list">
+                        <li>Vue.js 3 - 前端框架</li>
+                        <li>Vuex - 状态管理</li>
+                        <li>Vue Router - 路由管理</li>
+                        <li>Element Plus - UI组件库</li>
+                        <li>Axios - HTTP请求</li>
+                        <li>SCSS - CSS预处理器</li>
+                        <li>Webpack - 构建工具</li>
+                    </ul>
+                </div>
+
+                <div class="project-links">
+                    <a href="../index.html#projects" class="btn btn-primary">返回项目列表</a>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>项目亮点</h3>
+                <ul class="feature-list">
+                    <li>采用Vue 3 Composition API</li>
+                    <li>实现虚拟滚动优化性能</li>
+                    <li>集成第三方支付接口</li>
+                    <li>完整的错误处理机制</li>
+                    <li>SEO友好设计</li>
+                </ul>
+                
+                <h3 style="margin-top: 2rem;">开发挑战</h3>
+                <ul class="feature-list">
+                    <li>购物车状态管理</li>
+                    <li>支付流程安全性</li>
+                    <li>移动端用户体验优化</li>
+                    <li>性能监控和优化</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

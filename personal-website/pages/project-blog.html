@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>博客系统 - 何家智</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <style>
+        .project-detail {
+            max-width: 1200px;
+            margin: 100px auto 0;
+            padding: 2rem;
+        }
+        
+        .project-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .project-title {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .project-meta {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .meta-item {
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .project-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+        
+        .project-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .project-features, .tech-stack {
+            margin: 2rem 0;
+        }
+        
+        .feature-list, .tech-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        .feature-list li, .tech-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .feature-list li:before, .tech-list li:before {
+            content: "✓";
+            color: var(--secondary-color);
+            margin-right: 0.5rem;
+        }
+        
+        .btn {
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: var(--transition);
+            display: inline-block;
+            margin-right: 1rem;
+            margin-bottom: 1rem;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn-primary {
+            background: var(--secondary-color);
+            color: white;
+        }
+        
+        .btn-secondary {
+            background: var(--accent-color);
+            color: white;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .system-architecture {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+        
+        .architecture-diagram {
+            text-align: center;
+            margin: 1rem 0;
+            padding: 1rem;
+            background: white;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 0.9rem;
+            color: var(--text-color);
+        }
+        
+        .article-preview {
+            background: white;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .article-header {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .article-title {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .article-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .article-content {
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 768px) {
+            .project-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .article-meta {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="../index.html" style="text-decoration: none; color: inherit;">何家智</a></div>
+        </div>
+    </nav>
+
+    <main class="project-detail">
+        <div class="project-header">
+            <h1 class="project-title">全栈博客系统</h1>
+            <div class="project-meta">
+                <div class="meta-item"><strong>项目类型：</strong>全栈开发</div>
+                <div class="meta-item"><strong>开发时间：</strong>2024年3月-2024年8月</div>
+                <div class="meta-item"><strong>项目状态：</strong>已完成</div>
+            </div>
+        </div>
+
+        <div class="project-content">
+            <div class="project-info">
+                <h2>项目概述</h2>
+                <p>这是一个功能完整的全栈博客系统,采用MERN技术栈(MongoDB, Express, React, Node.js)开发。系统支持文章发布、用户管理、评论互动等完整功能，具有良好的扩展性和性能。</p>
+
+                <div class="project-features">
+                    <h3>主要功能</h3>
+                    <ul class="feature-list">
+                        <li>用户注册登录和权限管理</li>
+                        <li>文章发布和编辑(Markdown支持)</li>
+                        <li>文章分类和标签系统</li>
+                        <li>评论和回复功能</li>
+                        <li>文章搜索和筛选</li>
+                        <li>用户个人资料管理</li>
+                        <li>管理员后台管理系统</li>
+                        <li>响应式设计，适配移动端</li>
+                    </ul>
+                </div>
+
+                <div class="article-preview">
+                    <div class="article-header">
+                        <h3 class="article-title">现代Web开发最佳实践</h3>
+                        <div class="article-meta">
+                            <span>作者：何家智</span>
+                            <span>发布日期:2024-10-15</span>
+                            <span>分类：技术文章</span>
+                            <span>标签:Web开发, 前端, React</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <p>在现代Web开发中,采用合适的技术栈和架构设计至关重要。本文介绍了如何使用MERN技术栈构建高性能的全栈应用...</p>
+                        <p style="margin-top: 1rem;"><strong>阅读更多 →</strong></p>
+                    </div>
+                </div>
+
+                <div class="system-architecture">
+                    <h3>系统架构</h3>
+                    <div class="architecture-diagram">
+                        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin: 1rem 0;">
+                            <div style="text-align: center;">
+                                <div style="font-weight: bold; color: var(--secondary-color);">客户端</div>
+                                <div>React</div>
+                                <div>Redux</div>
+                                <div>Ant Design</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-weight: bold; color: var(--secondary-color);">服务器</div>
+                                <div>Node.js</div>
+                                <div>Express</div>
+                                <div>JWT</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-weight: bold; color: var(--secondary-color);">数据库</div>
+                                <div>MongoDB</div>
+                                <div>Mongoose</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p>系统采用前后端分离架构,前端使用React构建用户界面,Redux进行状态管理,后端使用Node.js和Express提供RESTful API,数据存储在MongoDB中,使用JWT进行用户认证。</p>
+                </div>
+
+                <div class="tech-stack">
+                    <h3>技术栈</h3>
+                    <ul class="tech-list">
+                        <li>React - 前端框架</li>
+                        <li>Redux - 状态管理</li>
+                        <li>Ant Design - UI组件库</li>
+                        <li>Node.js - 后端运行环境</li>
+                        <li>Express.js - Web应用框架</li>
+                        <li>MongoDB - NoSQL数据库</li>
+                        <li>Mongoose - MongoDB对象建模</li>
+                        <li>JWT - 身份认证</li>
+                        <li>Markdown解析器</li>
+                        <li>Webpack - 构建工具</li>
+                    </ul>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <a href="../index.html#projects" class="btn btn-primary">返回项目列表</a>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <h3>项目特色</h3>
+                <ul class="feature-list">
+                    <li>完整的用户认证系统</li>
+                    <li>Markdown编辑器集成</li>
+                    <li>RESTful API设计规范</li>
+                    <li>文件上传功能支持</li>
+                    <li>SEO优化方案实施</li>
+                    <li>性能监控和日志记录</li>
+                    <li>响应式设计，移动端友好</li>
+                    <li>代码高亮和语法着色</li>
+                </ul>
+                
+                <h3 style="margin-top: 2rem;">数据库设计</h3>
+                <ul class="feature-list">
+                    <li>用户模型(User)</li>
+                    <li>文章模型(Article)</li>
+                    <li>分类模型(Category)</li>
+                    <li>标签模型(Tag)</li>
+                    <li>评论模型(Comment)</li>
+                    <li>文件模型(File)</li>
+                </ul>
+                
+                <h3 style="margin-top: 2rem;">API接口</h3>
+                <ul class="feature-list">
+                    <li>用户认证相关接口</li>
+                    <li>文章CRUD操作接口</li>
+                    <li>评论管理接口</li>
+                    <li>文件上传接口</li>
+                    <li>搜索和筛选接口</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

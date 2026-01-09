@@ -1,0 +1,57 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "电商网站前端",
+      "description": "使用Vue.js开发的响应式电商网站前端,包含商品展示、购物车、用户登录等功能。",
+      "technologies": ["Vue.js", "Vuex", "Vue Router", "Element UI"],
+      "category": "前端开发",
+      "status": "已完成",
+      "demoUrl": "#",
+      "detailUrl": "pages/project-ecommerce.html",
+      "githubUrl": "#",
+      "features": [
+        "用户认证系统",
+        "商品管理",
+        "购物车功能",
+        "订单处理",
+        "响应式设计"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "数据可视化平台",
+      "description": "基于React的数据可视化项目,支持多种图表类型和数据导入导出功能。",
+      "technologies": ["React", "D3.js", "Ant Design", "Node.js"],
+      "category": "全栈开发",
+      "status": "已完成",
+      "demoUrl": "#",
+      "detailUrl": "pages/project-dataviz.html",
+      "githubUrl": "#",
+      "features": [
+        "多种图表类型",
+        "数据导入导出",
+        "实时数据更新",
+        "自定义仪表板"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "博客系统",
+      "description": "全栈博客系统，支持文章发布、评论、用户管理等功能。",
+      "technologies": ["Node.js", "Express", "MongoDB", "React"],
+      "category": "全栈开发",
+      "status": "已完成",
+      "demoUrl": "#",
+      "detailUrl": "pages/project-blog.html",
+      "githubUrl": "#",
+      "features": [
+        "文章管理",
+        "评论系统",
+        "用户认证",
+        "内容搜索",
+        "响应式设计"
+      ]
+    }
+  ]
+}

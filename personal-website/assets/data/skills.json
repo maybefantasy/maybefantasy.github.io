@@ -1,0 +1,68 @@
+{
+  "frontend": [
+    {
+      "name": "HTML/CSS",
+      "level": 90,
+      "description": "语义化HTML和现代CSS布局,熟练掌握Flexbox、Grid等布局技术"
+    },
+    {
+      "name": "JavaScript",
+      "level": 85,
+      "description": "原生JS和ES6+特性，熟悉异步编程和模块化开发"
+    },
+    {
+      "name": "Vue.js",
+      "level": 80,
+      "description": "Vue 3 Composition API,Vuex状态管理,Vue Router路由"
+    },
+    {
+      "name": "React",
+      "level": 75,
+      "description": "React Hooks,组件化开发，状态管理"
+    }
+  ],
+  "backend": [
+    {
+      "name": "Node.js",
+      "level": 80,
+      "description": "Express框架,RESTful API设计,中间件开发"
+    },
+    {
+      "name": "Python",
+      "level": 85,
+      "description": "Django/Flask框架,数据处理，自动化脚本"
+    },
+    {
+      "name": "MySQL",
+      "level": 75,
+      "description": "数据库设计,SQL优化,事务处理"
+    },
+    {
+      "name": "MongoDB",
+      "level": 70,
+      "description": "NoSQL数据库,文档设计，聚合查询"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Git版本控制",
+      "level": 85,
+      "description": "分支管理，代码合并，团队协作"
+    },
+    {
+      "name": "响应式设计",
+      "level": 90,
+      "description": "移动优先，媒体查询，弹性布局"
+    },
+    {
+      "name": "UI/UX设计",
+      "level": 75,
+      "description": "用户研究，交互设计，原型制作"
+    },
+    {
+      "name": "项目管理",
+      "level": 70,
+      "description": "需求分析，进度控制，团队协作"
+    }
+  ]
+}
